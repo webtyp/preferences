@@ -1,0 +1,12 @@
+{
+  "languages": ["es", "zh", "hi", "ar", "pt", "fr", "de", "ru"],
+  "keys": {
+    "preferences: a name is needed, without '=' or line breaks": ["preferencias: falta un nombre, sin '=' ni saltos de línea", "偏好设置：需要一个名称，不能包含 '=' 或换行", "प्राथमिकताएँ: एक नाम चाहिए, '=' या पंक्ति विराम के बिना", "التفضيلات: يلزم اسم بدون '=' أو فواصل أسطر", "preferências: é preciso um nome, sem '=' nem quebras de linha", "préférences : un nom est nécessaire, sans '=' ni saut de ligne", "Einstellungen: ein Name ist nötig, ohne '=' oder Zeilenumbruch", "настройки: нужно имя без '=' и переносов строк"],
+    "preferences: database is required": ["preferencias: falta la base de datos", "偏好设置：需要数据库", "प्राथमिकताएँ: डेटाबेस आवश्यक है", "التفضيلات: قاعدة البيانات مطلوبة", "preferências: o banco de dados é obrigatório", "préférences : la base de données est requise", "Einstellungen: Datenbank erforderlich", "настройки: нужна база данных"],
+    "preferences: id generator is required": ["preferencias: falta el generador de ids", "偏好设置：需要 ID 生成器", "प्राथमिकताएँ: आईडी जनरेटर आवश्यक है", "التفضيلات: مولد المعرفات مطلوب", "preferências: o gerador de ids é obrigatório", "préférences : le générateur d'identifiants est requis", "Einstellungen: ID-Generator erforderlich", "настройки: нужен генератор идентификаторов"],
+    "preferences: nobody is signed in": ["preferencias: nadie ha iniciado sesión", "偏好设置：没有人登录", "प्राथमिकताएँ: कोई साइन इन नहीं है", "التفضيلات: لم يسجل أحد الدخول", "preferências: ninguém entrou", "préférences : personne n'est connecté", "Einstellungen: niemand ist angemeldet", "настройки: никто не вошёл"],
+    "preferences: tenant is required": ["preferencias: falta el inquilino", "偏好设置：需要租户", "प्राथमिकताएँ: टेनेंट आवश्यक है", "التفضيلات: المستأجر مطلوب", "preferências: o inquilino é obrigatório", "préférences : le locataire est requis", "Einstellungen: Mandant erforderlich", "настройки: нужен арендатор"],
+    "preferences: the value must fit on one line": ["preferencias: el valor debe caber en una línea", "偏好设置：值必须在一行内", "प्राथमिकताएँ: मान एक पंक्ति में होना चाहिए", "التفضيلات: يجب أن تكون القيمة في سطر واحد", "preferências: o valor deve caber em uma linha", "préférences : la valeur doit tenir sur une ligne", "Einstellungen: der Wert muss in eine Zeile passen", "настройки: значение должно умещаться в одну строку"],
+    "value": ["valor", "值", "मान", "القيمة", "valor", "valeur", "Wert", "значение"]
+  }
+}
