@@ -4,7 +4,6 @@ package mine
 
 import (
 	"webtyp.com/model"
-	"webtyp.com/orm"
 	"webtyp.com/crud"
 	"webtyp.com/storage"
 )
@@ -64,23 +63,6 @@ var Preference_ = struct {
 	Name: "name",
 	Value: "value",
 	TenantId: "tenant_id",
-}
-
-func ReadOnePreference(qb *orm.QB, model *Preference) (*Preference, error) {
-	err := qb.ReadOne()
-	if err != nil {
-		return nil, err
-	}
-	return model, nil
-}
-
-func ReadAllPreference(qb *orm.QB) (PreferenceList, error) {
-	var results PreferenceList
-	err := qb.ReadAll(
-		func() model.Model { return &Preference{} },
-		func(m model.Model) { results = append(results, m.(*Preference)) },
-	)
-	return results, err
 }
 
 // ModelName is the module identity: Definition.Name.
