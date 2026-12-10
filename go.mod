@@ -3,7 +3,7 @@ module webtyp.com/preferences
 go 1.26.8
 
 require (
-	webtyp.com/crud v0.0.41
+	webtyp.com/crud v0.0.42
 	webtyp.com/ddl v0.0.64
 	webtyp.com/dom v0.13.39
 	webtyp.com/fmt v1.0.5
