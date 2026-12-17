@@ -17,9 +17,12 @@ package preferences
 
 import "webtyp.com/fmt"
 
-// The browser keeps each scope in one entry, one "name=value" per line.
+// PersonEntry is the localStorage entry that keeps the signed-in person's choices, one "name=value" per line:
+// what a tool that inspects the browser reads (webtyp.com/apptest checks it is gone after signing out).
+const PersonEntry = "webtyp-person"
+
+// The browser keeps each other scope in one entry, one "name=value" per line.
 const (
-	personEntry = "webtyp-person"
 	deviceEntry = "webtyp-device"
 	lineBreak   = "\n"
 	equalsSign  = "="
@@ -99,7 +102,7 @@ func (p Preference) Forget() error {
 
 func (p Preference) entry() string {
 	if p.person {
-		return personEntry
+		return PersonEntry
 	}
 	return deviceEntry
 }
@@ -161,14 +164,14 @@ func Fill(saved []Saved) error {
 		}
 		b = with(b, s.Name, s.Value)
 	}
-	return write(personEntry, b)
+	return write(PersonEntry, b)
 }
 
 // ForgetPerson erases the person's choices from this browser and unplugs the Saver: the app shell calls it when
 // the person signs out, so whoever comes next sees the app's defaults. This device's choices stay.
 func ForgetPerson() error {
 	saver = nil
-	return write(personEntry, nil)
+	return write(PersonEntry, nil)
 }
 
 func lookup(lines []string, name string) (string, bool) {
