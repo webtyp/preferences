@@ -8,7 +8,7 @@ require (
 	webtyp.com/dom v0.13.41
 	webtyp.com/fmt v1.0.5
 	webtyp.com/model v0.2.36
-	webtyp.com/orm v0.12.76
+	webtyp.com/orm v0.12.78
 	webtyp.com/router v0.5.28
 	webtyp.com/storage v0.2.16
 )
