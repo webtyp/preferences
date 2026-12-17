@@ -5,7 +5,7 @@ go 1.26.8
 require (
 	webtyp.com/crud v0.0.55
 	webtyp.com/ddl v0.0.68
-	webtyp.com/dom v0.13.41
+	webtyp.com/dom v0.13.47
 	webtyp.com/fmt v1.0.5
 	webtyp.com/model v0.2.36
 	webtyp.com/orm v0.12.78
